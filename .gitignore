@@ -38,3 +38,4 @@ lib/
 
 # Temporary tree discovery exports
 exports/
+html_output/
