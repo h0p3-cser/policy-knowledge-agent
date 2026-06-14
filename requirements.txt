@@ -1,0 +1,7 @@
+httpx
+beautifulsoup4
+lxml
+openai
+rich
+pydantic
+aiohttp
