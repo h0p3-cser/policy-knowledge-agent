@@ -202,6 +202,7 @@ result = export_for_research(traces, output_dir="output", render_images=True)
 - `depth_analysis.json` — 深度分层统计
 - `convergence_metrics.json` — 收敛指标
 - `path_summary.json` — 路径分析
+- `research_graph.dot` — graphviz DOT 源文件
 
 详见 [TECHNICAL_DOC.md](./TECHNICAL_DOC.md)
 
